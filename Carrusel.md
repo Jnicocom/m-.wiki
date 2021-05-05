@@ -38,6 +38,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 | [m-carousel__bullet](#m-carousel__bullet "m-carousel__bullet") |
 | [m-carousel__callback](#m-carousel__callback "m-carousel__callback") |
 
+&nbsp;
+
 ------------
 
 # m-carousel
@@ -53,6 +55,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 | [m--template](#m--template "m--template") | 1 |
 | [m--size](#m--size "m--size") | 2 |
 | [m--debug](#m--debug "m--debug") | 3 |
+
+&nbsp;
 
 ## m--template
 
@@ -70,13 +74,19 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 </script>
 ```
 
+&nbsp;
+
 ## m--size
 
 **&rsaquo; `m--size-small`** reduce la altura del carrusel y ajusta sus elementos.
 
+&nbsp;
+
 ## m--debug
 
 **&rsaquo; `m--debug`** habilita el modo debug.
+
+&nbsp;
 
 ------------
 
@@ -95,6 +105,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
     </div>
 </div>
 ```
+&nbsp;
 
 ------------
 
@@ -110,6 +121,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 | Modificador | Colocación |
 | :------------ | :------------ |
 | [m--template](#m--template "m--template") | 1 |
+
+&nbsp;
 
 ## m--template
 
@@ -144,6 +157,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 * Debe contener únicamente `m-button` hasta un máximo de dos.
 
+&nbsp;
+
 ------------
 
 # m-carousel__text
@@ -159,6 +174,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 | [m--color](#m--color "m--color") | 3 |
 | [m--align](#m--align "m--align") | 4 |
 
+&nbsp;
+
 ## m--size
 
 **&rsaquo; `m--size-smaller`** reduce el tamaño del texto al máximo.
@@ -171,6 +188,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--size-larger`** aumenta el tamaño del texto al máximo.
 
+&nbsp;
+
 ## m--weight
 
 **&rsaquo; `m--weight-lighter`** reduce el peso del texto al máximo.
@@ -178,6 +197,8 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 **&rsaquo; `m--weight-normal`** aumenta el peso del texto.
 
 **&rsaquo; `m--weight-bold`** aumenta el peso del texto al máximo.
+
+&nbsp;
 
 ## m--color
 
@@ -187,11 +208,15 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--color-gray`** modifica el color del texto a gris oscuro.
 
+&nbsp;
+
 ## m--align
 
 **&rsaquo; `m--align-right`** alinea el texto a la derecha.
 
 **&rsaquo; `m--align-left`** alinea el texto a la izquierda.
+
+&nbsp;
 
 ------------
 
@@ -206,15 +231,21 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 | [m--size](#m--size "m--size") | 1 |
 | [m--position](#m--position "m--position") | 2 |
 
+&nbsp;
+
 ## m--size
 
 **&rsaquo; `m--size-medium`** aumenta el tamaño de la imagen.
+
+&nbsp;
 
 ## m--position
 
 **&rsaquo; `m--position-end`** desplaza la imagen hacia la derecha.
 
 **&rsaquo; `m--position-start`** desplaza la imagen hacia la izquierda.
+
+&nbsp;
 
 ------------
 
@@ -223,3 +254,5 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 **&rsaquo; `m-carousel__callback`** crea un callback.
 
 * Debe crearse usando la etiqueta `<iframe>`.
+
+&nbsp;
