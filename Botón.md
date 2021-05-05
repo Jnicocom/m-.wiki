@@ -12,6 +12,7 @@ Usa la siguiente estructura para crear un botón:
 | :------------ |
 | [m-button](#m-button "m-button") |
 
+&nbsp;
 ***
 
 # m-button
@@ -59,3 +60,5 @@ Usa la siguiente estructura para crear un botón:
 ## m--icon-position
 
 **&rsaquo; `m--icon-position-right`** desplaza el ícono hacia la derecha del botón.
+
+&nbsp;
