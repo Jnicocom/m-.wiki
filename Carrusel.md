@@ -80,16 +80,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--debug`** habilita el modo debug.
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+------------
 
 # m-carousel__slide
 
@@ -107,16 +98,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 </div>
 ```
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+------------
 
 # m-carousel__block
 
@@ -158,16 +140,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 * <ins>Debe</ins> contener únicamente `m-button` hasta un máximo de dos.
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+------------
 
 # m-carousel__text
 
@@ -209,16 +182,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--align-left`** alinea el texto a la izquierda.
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+------------
 
 # m-carousel__bullet
 
@@ -238,16 +202,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--start`** desplaza la imagen hacia la izquierda.
 
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+------------
 
 # m-carousel__callback
 
