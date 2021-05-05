@@ -8,3 +8,9 @@
 - [x] Modal (próximamente)
 - [x] Acordión (próximamente)
 - [x] Descubre API (próximamente)
+
+&nbsp;
+
+## También tienes a la mano...
+
+- [x] Colores (CSS)
