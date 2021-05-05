@@ -144,7 +144,7 @@ $('.--easy-carousel').slick({
 > HTML
 
 ```html
-<div class="m-carousel__block m--hero">
+<div class="m-carousel__block m--template-hero">
     <div class="m-carousel__text">
         Copy primario
     </div>
@@ -156,7 +156,7 @@ $('.--easy-carousel').slick({
 > HTML
 
 ```html
-<div class="m-carousel__block m--hero">
+<div class="m-carousel__block m--template-hero">
     <div class="m-carousel__text">
         Copy secundario
     </div>
