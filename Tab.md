@@ -50,7 +50,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 &nbsp;
 
-# Cosas que también son buenas saber
+# Cosas que también es útil conocer
 
 ## Mostrar un tab por defecto
 
