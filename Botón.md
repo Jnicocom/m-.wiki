@@ -30,6 +30,7 @@ Usa la siguiente estructura para crear un botón:
 | [m--template](#m--template "m--template") | 1 |
 | [m--icon](#m--icon "m--icon") | 2 |
 | [m--icon-position](#m--icon-position "m--icon-position") | 3 |
+| [m--active](#m--active "m--active") | 4 |
 
 &nbsp;
 
@@ -60,5 +61,13 @@ Usa la siguiente estructura para crear un botón:
 ## m--icon-position
 
 **&rsaquo; `m--icon-position-right`** desplaza el ícono hacia la derecha del botón.
+
+&nbsp;
+
+## m--active
+
+**&rsaquo; `m--active`** modifica el estado del botón a "activo".
+
+* Es útil para [mostrar un tab por defecto](https://github.com/Jnicocom/m-/wiki/Tab#mostrar-un-tab-por-defecto "mostrar un tab por defecto").
 
 &nbsp;
