@@ -54,8 +54,6 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 | [Size](#size "Size") | m--size |
 | [Debug](#debug "Debug") | m--debug |
 
-------------
-
 ## m--template
 
 **&rsaquo; `m--template-custom-slick`** habilita la creación de un slick personalizado, por ejemplo:
@@ -146,8 +144,6 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m-carousel__text`** crea un texto.
 
-------------
-
 ## m--color
 
 **&rsaquo; `m--color-blue`** modifica el color del texto a azul claro.
@@ -189,8 +185,6 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 **&rsaquo; `m-carousel__bullet`** crea un bullet.
 
 * <ins>Debe</ins> crearse usando la etiqueta `<img>`.
-
-------------
 
 ## m--size
 
