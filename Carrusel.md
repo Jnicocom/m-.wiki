@@ -1,5 +1,7 @@
 Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
+> HTML
+
 ```html
 <div class="m-carousel">
     <div class="m-carousel__slide">
@@ -64,16 +66,17 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 > Por ejemplo, reemplazar el slick por defecto del carrusel **--easy-carousel**:
 
+> HTML
 ```html
 <div class="m-carousel m--template-custom-slick --easy-carousel">
     <!-- m-carousel__slider -->
 </div>
-
-<script>
-    $('.--easy-carousel').slick({
-        //...
-    });
-</script>
+```
+> JS
+```js
+$('.--easy-carousel').slick({
+    //...
+});
 ```
 
 &nbsp;
@@ -98,11 +101,15 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 * Debe crearse como hijo inmediado de un `m-carousel`.
 
-> Cada `m-carousel__slide` y su modificador personalizado posee un wrap de forma automática, por ejemplo:
+> **Nota:** El modificador personalizado de cada `m-carousel__slide` posee un wrap de forma automática.
+
+> Por ejemplo, el wrap generado de forma automática del slide **--easy-banner-slide** será:
+
+> HTML
 
 ```html
-<div class="m-carousel__slide-wrap --mi-modificador-personalizado-wrap"> <!-- wraps automåticos -->
-    <div class="m-carousel__slide --mi-modificador-personalizado">
+<div class="m-carousel__slide-wrap --easy-banner-slide-wrap"> <!-- wrap automático -->
+    <div class="m-carousel__slide --easy-banner-slide">
         <!-- m-carousel__block -->
     </div>
 </div>
@@ -115,7 +122,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m-carousel__block`** crea un bloque.
 
-* <ins>La primera instancia debe</ins> crearse como hijo inmediado de un `m-carousel__slide`.
+* La primera instancia debe crearse como hijo inmediado de un `m-carousel__slide`.
 * Puede contener otros `m-carousel__block`.
 
 ###### El elemento m-carousel__block soporta los siguientes modificadores:
@@ -130,9 +137,11 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--template-hero`** modifica el bloque para la inclusión exclusiva de copys primarios y secundarios.
 
-* <ins>Debe</ins> contener únicamente `m-carousel__text` hasta un máximo de dos.
+* Debe contener únicamente `m-carousel__text` hasta un máximo de dos.
 
-> Si existe un único `m-carousel__text` este será el copy primario.
+> **Nota:** Si existe un único `m-carousel__text` este será el copy primario.
+
+> HTML
 
 ```html
 <div class="m-carousel__block m--hero">
@@ -142,7 +151,9 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 </div>
 ```
 
-> Si existen dos `m-carousel__text` el primero será el copy secundario y el segundo el primario.
+> **Nota:** Si existen dos `m-carousel__text` el primero será el copy secundario y el segundo el primario.
+
+> HTML
 
 ```html
 <div class="m-carousel__block m--hero">
