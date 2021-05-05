@@ -8,29 +8,27 @@ Usa la siguiente estructura para crear un botón:
 
 ###### Un botón se compone de los siguientes elementos:
 
-| Elemento | Clase |
-| :------------ | :------------ |
-| [Button](#button "Button") | m-button |
+| Elemento |
+| :------------ |
+| [m-button](#m-button "m-button") |
 
 ***
 
-## m-button
+# m-button
 
 **&rsaquo; `m-button`** crea un botón.
 
-* Usa la etiqueta `<a>`.
+* Debe crearse usando la etiqueta `<a>`.
 
-* Asigna el atributo `data-layer-copy` con el copy del botón.
+* Debe asignarse el atributo `data-layer-copy` con el copy del botón.
 
 ###### El elemento m-button soporta los siguientes modificadores:
 
-| Modificador | Clase |
+| Modificador | Colocación |
 | :------------ | :------------ |
-| [Template](#template "Template") | m--template |
-| [Icon](#icon "Icon") | m--icon |
-| [Icon position](#icon-position "Icon position") | m--icon-position |
-
-***
+| [m--template](#m--template "m--template") | 1 |
+| [m--icon](#m--icon "m--icon") | 2 |
+| [m--icon-position](#m--icon-position "m--icon-position") | 3 |
 
 ## m--template
 
