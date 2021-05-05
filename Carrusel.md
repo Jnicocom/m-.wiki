@@ -60,15 +60,17 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 ## m--template
 
-**&rsaquo; `m--template-custom-slick`** habilita la creación de un slick personalizado, por ejemplo:
+**&rsaquo; `m--template-custom-slick`** habilita la creación de un slick personalizado.
+
+> Por ejemplo, reemplazar el slick por defecto del carrusel **--easy-carousel**:
 
 ```html
-<div class="m-carousel m--template-custom-slick --mi-carrusel">
+<div class="m-carousel m--template-custom-slick --easy-carousel">
     <!-- m-carousel__slider -->
 </div>
 
 <script>
-    $('.--mi-carrusel').slick({
+    $('.--easy-carousel').slick({
         //...
     });
 </script>
@@ -256,3 +258,32 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 * Debe crearse usando la etiqueta `<iframe>`.
 
 &nbsp;
+***
+
+# Preguntas frecuentes
+
+## Parámetros por defecto del slick de un carrusel
+
+```js
+//JS
+
+slick({
+    autoplay: true,
+    autoplaySpeed: 7000,
+    speed: 500,
+    arrows: false,
+    infinite: true,
+    dots: true,
+    nextArrow: '<div class="m-carousel__arrow m--next"><span class="m-carousel__arrow__icon"></span><span class="m-carousel__arrow__icon m--white"></span></div>',
+    prevArrow: '<div class="m-carousel__arrow m--previous"><span class="m-carousel__arrow__icon"></span><span class="m-carousel__arrow__icon m--white"></span></div>',
+    mobileFirst: true,
+    responsive: [
+        {
+            breakpoint: 767,
+            settings: {
+                arrows: true
+            }
+        }
+    ]
+});
+```
