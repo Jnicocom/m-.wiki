@@ -30,6 +30,8 @@ Usa la siguiente estructura para crear un botón:
 | [m--icon](#m--icon "m--icon") | 2 |
 | [m--icon-position](#m--icon-position "m--icon-position") | 3 |
 
+&nbsp;
+
 ## m--template
 
 **&rsaquo; `m--template-white`** modifica el fondo del botón a blanco con texto azul oscuro.
@@ -44,11 +46,15 @@ Usa la siguiente estructura para crear un botón:
 
 **&rsaquo; `m--template-green`** modifica el fondo del botón a verde claro con texto blanco.
 
+&nbsp;
+
 ## m--icon
 
 **&rsaquo; `m--icon-callcenter`** añade el ícono "call center" al botón.
 
 **&rsaquo; `m--icon-phone`** añade el ícono "phone" al botón.
+
+&nbsp;
 
 ## m--icon-position
 
