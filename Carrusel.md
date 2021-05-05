@@ -5,21 +5,21 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 ```html
 <div class="m-carousel">
     <div class="m-carousel__slide">
-        <div class="m-carousel__block m--hero">
+        <div class="m-carousel__block m--template-hero">
             <div class="m-carousel__text">
-                Copy secundario del slide
+                Copy secundario
             </div>
             <div class="m-carousel__text">
-                Copy primario del slide; usa br <br>
+                Copy primario; usa br <br>
                 para añadir saltos de línea
             </div>
         </div>
         <div class="m-carousel__block">
-            <img class="m-carousel__bullet" src="" alt="">
+            <img class="m-carousel__bullet" src="#" alt="">
         </div>
         <div class="m-carousel__block">
-            <div class="m-carousel__block m--buttons" data-category="movistarco - home - carrusel">
-                <a class="m-button" href="#" data-layer-copy="Texto del botón">Texto del botón</a>
+            <div class="m-carousel__block m--template-buttons">
+                <a class="m-button" href="#" data-layer-copy="Copy del botón">Copy del botón</a>
             </div>
             <span class="m-carousel__text m--smaller">
                 Aplican términos y condiciones
