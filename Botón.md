@@ -53,9 +53,11 @@ Usa la siguiente estructura para crear un botón:
 
 **&rsaquo; `m--template-green-light-2`** modifica el fondo del botón a **verde claro con texto y borde blanco**.
 
-**&rsaquo; `m--template-white`** modifica el fondo del botón a **blanco con texto y borde azul oscuro**.
+**&rsaquo; `m--template-white`** modifica el fondo del botón a **blanco con texto azul oscuro**.
 
-**&rsaquo; `m--template-white-2`** modifica el fondo del botón a **blanco con texto y borde azul claro**.
+**&rsaquo; `m--template-white-2`** modifica el fondo del botón a **blanco con texto y borde azul oscuro**.
+
+**&rsaquo; `m--template-white-3`** modifica el fondo del botón a **blanco con texto y borde azul claro**.
 
 &nbsp;
 
