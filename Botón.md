@@ -21,9 +21,12 @@ Usa la siguiente estructura para crear un botón:
 
 **&rsaquo; `m-button`** crea un botón.
 
-* Debe crearse usando la etiqueta `<a>`.
+* Debes crearlo usando la etiqueta `<a>`.
 
-* Debe asignarse el atributo `data-layer-copy` con el copy del botón.
+* Debes asignarle el atributo `data-layer-copy` con el copy del botón.
+
+* Puedes usar `<br>` para crear una salto de línea.
+
 
 ###### El elemento m-button soporta los siguientes modificadores:
 
