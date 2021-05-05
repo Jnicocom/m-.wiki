@@ -271,7 +271,7 @@ $('.--easy-carousel').slick({
 &nbsp;
 ***
 
-# Preguntas frecuentes
+# Cosas que también es útil conocer
 
 ## Parámetros por defecto del slick de un carrusel
 
