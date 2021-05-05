@@ -29,14 +29,14 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 ###### Un carrusel se compone de los siguientes elementos:
 
-| Elemento | Clase |
-| :------------ | :------------ |
-| [Carousel](#carousel "Carousel") | m-carousel |
-| [Slide](#slide-carousel "Slide") | m-carousel__slide |
-| [Block](#block-carousel "Block") | m-carousel__block |
-| [Text](#text-carousel "Text") | m-carousel__text |
-| [Bullet](#bullet-carousel "Bullet") | m-carousel__bullet |
-| [Callback](#callback-carousel "Callback") | m-carousel__callback |
+| Elemento |
+| :------------ |
+| [m-carousel](#m-carousel "m-carousel") |
+| [m-carousel__slide](#m-carousel__slide "m-carousel__slide") |
+| [m-carousel__block](#m-carousel__block "m-carousel__block") |
+| [m-carousel__text](#m-carousel__text "m-carousel__text") |
+| [m-carousel__bullet](#m-carousel__bullet "m-carousel__bullet") |
+| [m-carousel__callback](#m-carousel__callback "m-carousel__callback") |
 
 ------------
 
@@ -48,11 +48,11 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 ###### El elemento m-carousel soporta los siguientes modificadores:
 
-| Modificador | Clase |
+| Modificador | Colocación |
 | :------------ | :------------ |
-| [Template](#template "Template") | m--template |
-| [Size](#size "Size") | m--size |
-| [Debug](#debug "Debug") | m--debug |
+| [m--template](#m--template "m--template") | 1 |
+| [m--size](#m--size "m--size") | 2 |
+| [m--debug](#m--debug "m--debug") | 3 |
 
 ## m--template
 
@@ -84,7 +84,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m-carousel__slide`** crea un slide.
 
-* <ins>Debe</ins> crearse como hijo inmediado de un `m-carousel`.
+* Debe crearse como hijo inmediado de un `m-carousel`.
 
 > Cada `m-carousel__slide` y su modificador personalizado posee un wrap de forma automática, por ejemplo:
 
@@ -105,9 +105,15 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 * <ins>La primera instancia debe</ins> crearse como hijo inmediado de un `m-carousel__slide`.
 * Puede contener otros `m-carousel__block`.
 
+###### El elemento m-carousel__block soporta los siguientes modificadores:
+
+| Modificador | Colocación |
+| :------------ | :------------ |
+| [m--template](#m--template "m--template") | 1 |
+
 ## m--template
 
-**&rsaquo; `m--hero`** modifica el bloque para la inclusión exclusiva de copys primarios y secundarios.
+**&rsaquo; `m--template-hero`** modifica el bloque para la inclusión exclusiva de copys primarios y secundarios.
 
 * <ins>Debe</ins> contener únicamente `m-carousel__text` hasta un máximo de dos.
 
@@ -134,9 +140,9 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 </div>
 ```
 
-**&rsaquo; `m--buttons`** modifica el bloque para la inclusión exclusiva de botones.
+**&rsaquo; `m--template-buttons`** modifica el bloque para la inclusión exclusiva de botones.
 
-* <ins>Debe</ins> contener únicamente `m-button` hasta un máximo de dos.
+* Debe contener únicamente `m-button` hasta un máximo de dos.
 
 ------------
 
@@ -144,13 +150,14 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m-carousel__text`** crea un texto.
 
-## m--color
+###### El elemento m-carousel__text soporta los siguientes modificadores:
 
-**&rsaquo; `m--color-blue`** modifica el color del texto a azul claro.
-
-**&rsaquo; `m--color-blue-2`** modifica el color del texto a azul oscuro.
-
-**&rsaquo; `m--color-gray`** modifica el color del texto a gris oscuro.
+| Modificador | Colocación |
+| :------------ | :------------ |
+| [m--size](#m--size "m--size") | 1 |
+| [m--weight](#m--weight "m--weight")| 2 |
+| [m--color](#m--color "m--color") | 3 |
+| [m--align](#m--align "m--align") | 4 |
 
 ## m--size
 
@@ -172,6 +179,14 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m--weight-bold`** aumenta el peso del texto al máximo.
 
+## m--color
+
+**&rsaquo; `m--color-blue`** modifica el color del texto a azul claro.
+
+**&rsaquo; `m--color-blue-2`** modifica el color del texto a azul oscuro.
+
+**&rsaquo; `m--color-gray`** modifica el color del texto a gris oscuro.
+
 ## m--align
 
 **&rsaquo; `m--align-right`** alinea el texto a la derecha.
@@ -184,17 +199,22 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m-carousel__bullet`** crea un bullet.
 
-* <ins>Debe</ins> crearse usando la etiqueta `<img>`.
+* Debe crearse usando la etiqueta `<img>`.
+
+| Modificador | Colocación |
+| :------------ | :------------ |
+| [m--size](#m--size "m--size") | 1 |
+| [m--position](#m--position "m--position") | 2 |
 
 ## m--size
 
-**&rsaquo; `m--medium`** aumenta el tamaño de la imagen.
+**&rsaquo; `m--size-medium`** aumenta el tamaño de la imagen.
 
 ## m--position
 
-**&rsaquo; `m--end`** desplaza la imagen hacia la derecha.
+**&rsaquo; `m--position-end`** desplaza la imagen hacia la derecha.
 
-**&rsaquo; `m--start`** desplaza la imagen hacia la izquierda.
+**&rsaquo; `m--position-start`** desplaza la imagen hacia la izquierda.
 
 ------------
 
@@ -202,4 +222,4 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 **&rsaquo; `m-carousel__callback`** crea un callback.
 
-* <ins>Debe</ins> crearse usando la etiqueta `<iframe>`.
+* Debe crearse usando la etiqueta `<iframe>`.
