@@ -51,7 +51,7 @@ Usa la siguiente estructura para crear un botón:
 
 ## m--icon
 
-**&rsaquo; `m--icon-callcenter`** añade el ícono "call center" al botón.
+**&rsaquo; `m--icon-call-center`** añade el ícono "call center" al botón.
 
 **&rsaquo; `m--icon-phone`** añade el ícono "phone" al botón.
 
