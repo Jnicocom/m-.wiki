@@ -25,7 +25,7 @@ Usa la siguiente estructura para crear un botón:
 
 * Debes asignarle el atributo `data-layer-copy` con el copy del botón.
 
-* Puedes usar `<br>` para crear una salto de línea.
+* Puedes usar `<br>` para crear un salto de línea.
 
 
 ###### El elemento m-button soporta los siguientes modificadores:
@@ -41,17 +41,21 @@ Usa la siguiente estructura para crear un botón:
 
 ## m--template
 
-**&rsaquo; `m--template-blue`** modifica el fondo del botón a azul claro con texto blanco.
+**&rsaquo; `m--template-blue-dark`** _(por defecto)_ modifica el fondo del botón a **azul oscuro con texto blanco**.
 
-**&rsaquo; `m--template-blue-2`** modifica el fondo del botón a azul claro con texto y borde blanco.
+**&rsaquo; `m--template-blue-dark-2`** modifica el fondo del botón a **azul claro con texto y borde blanco**.
 
-**&rsaquo; `m--template-green`** modifica el fondo del botón a verde claro con texto blanco.
+**&rsaquo; `m--template-blue-light`** modifica el fondo del botón a **azul claro con texto blanco**.
 
-**&rsaquo; `m--template-white`** modifica el fondo del botón a blanco con texto azul oscuro.
+**&rsaquo; `m--template-blue-light-2`** modifica el fondo del botón a **azul claro con texto y borde blanco**.
 
-**&rsaquo; `m--template-white-2`** modifica el fondo del botón a blanco con texto y borde azul oscuro.
+**&rsaquo; `m--template-green-light`** modifica el fondo del botón a **verde claro con texto blanco**.
 
-**&rsaquo; `m--template-white-3`** modifica el fondo del botón a blanco con texto y borde azul claro.
+**&rsaquo; `m--template-green-light-2`** modifica el fondo del botón a **verde claro con texto y borde blanco**.
+
+**&rsaquo; `m--template-white`** modifica el fondo del botón a **blanco con texto y borde azul oscuro**.
+
+**&rsaquo; `m--template-white-2`** modifica el fondo del botón a **blanco con texto y borde azul claro**.
 
 &nbsp;
 
