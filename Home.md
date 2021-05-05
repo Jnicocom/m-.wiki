@@ -2,9 +2,9 @@
 
 # ¿Qué necesitas crear?
 
-- [x] [Botón](#botón "Botón")
-- [x] [Carrusel](#carrusel "Carrusel")
-- [x] Tab (próximamente)
+- [x] [Botón](https://github.com/Jnicocom/m-/wiki/Bot%C3%B3n "Botón")
+- [x] [Carrusel](https://github.com/Jnicocom/m-/wiki/Carrusel "Carrusel")
+- [x] [Tab](https://github.com/Jnicocom/m-/wiki/Tab "Tab")
 - [x] Modal (próximamente)
 - [x] Acordión (próximamente)
 - [x] Descubre API (próximamente)
