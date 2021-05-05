@@ -1,5 +1,3 @@
-# Botón
-
 Usa la siguiente estructura para crear un botón:
 
 ```html
