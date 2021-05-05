@@ -52,7 +52,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 ## Mostrar un tab por defecto
 
-Usa el modificador `m--active` en el `m-button` que corresponde al `m-tab` que deseas mostrar por defecto.
+Usa el modificador `m--active` en el `m-button` correspondiente al `m-tab` que deseas mostrar por defecto.
 
 > Por ejemplo, mostrar el **tab 2** por defecto:
 
