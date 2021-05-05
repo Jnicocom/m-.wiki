@@ -12,6 +12,8 @@ Usa la siguiente estructura para crear un botón:
 | :------------ | :------------ |
 | [Button](#button "Button") | m-button |
 
+***
+
 ## m-button
 
 **&rsaquo; `m-button`** crea un botón.
@@ -27,6 +29,8 @@ Usa la siguiente estructura para crear un botón:
 | [Template](#template "Template") | m--template |
 | [Icon](#icon "Icon") | m--icon |
 | [Icon position](#icon-position "Icon position") | m--icon-position |
+
+***
 
 ## m--template
 
