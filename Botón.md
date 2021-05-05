@@ -1,5 +1,7 @@
 Usa la siguiente estructura para crear un botón:
 
+> HTML
+
 ```html
 <a class="m-button" href="#" data-layer-copy="Copy del botón">
     Copy del botón
@@ -68,6 +70,6 @@ Usa la siguiente estructura para crear un botón:
 
 **&rsaquo; `m--active`** modifica el estado del botón a "activo".
 
-* Es útil para [mostrar un tab por defecto](https://github.com/Jnicocom/m-/wiki/Tab#mostrar-un-tab-por-defecto "mostrar un tab por defecto").
+* Útil para [mostrar un tab por defecto](https://github.com/Jnicocom/m-/wiki/Tab#mostrar-un-tab-por-defecto "mostrar un tab por defecto").
 
 &nbsp;
