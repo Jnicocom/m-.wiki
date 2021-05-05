@@ -47,3 +47,18 @@ Usa la siguiente estructura para crear un tab doble:
 * Debe contener únicamente `m-button` y asignarles el atributo `data-show-tab-id` con el `id` del `m-tab` que mostrará al ser pulsado.
 
 &nbsp;
+
+# Preguntas frecuentes
+
+## Mostrar un tab por defecto
+
+Usa el modificador `m--active` en el `m-button` que corresponde al `m-tab` que deseas mostrar por defecto.
+
+> Por ejemplo, mostrar el **tab 2** por defecto:
+
+```html
+<div class="m-tab m--template-buttons">
+    <a class="m-button" data-layer-copy="Botón tab 1" data-show-tab-id="tab-1">Botón tab 1</a>
+    <a class="m-button m--active" data-layer-copy="Botón tab 2" data-show-tab-id="tab-2">Botón tab 2</a>
+</div>
+```
