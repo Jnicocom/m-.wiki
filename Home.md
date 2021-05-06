@@ -2,7 +2,7 @@
 
 &nbsp;
 
-> **Asegúrate de [conocer esto antes de empezar](#antes-de-empezar "Antes de empezar")**.
+> **Asegúrate de conocer esto [antes de empezar](#antes-de-empezar "Antes de empezar")**.
 
 # ¿Qué necesitas crear?
 
