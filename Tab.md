@@ -17,9 +17,9 @@ Usa la siguiente estructura para crear un tab doble:
 <div>
 ```
 
-###### Un tab se compone de los siguientes elementos:
+###### Un tab se compone de los siguientes objetos:
 
-| Elemento |
+| Objecto |
 | :------------ |
 | [m-tab](#m-tab "m-tab") |
 
@@ -32,7 +32,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 * Debe asignarse el atributo `id` con un nombre único.
 
-###### El elemento m-tab soporta los siguientes modificadores:
+###### El objeto m-tab soporta los siguientes modificadores:
 
 | Modificador | Colocación |
 | :------------ | :------------ |
