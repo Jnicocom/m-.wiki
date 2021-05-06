@@ -53,8 +53,6 @@ Usa la siguiente estructura para crear un tab doble:
 
 # Cosas que no sobra saber
 
-&nbsp;
-
 ## Mostrar un tab por defecto
 
 Usa el modificador `m--active` en el `m-button` al que corresponde el `m-tab` que deseas mostrar por defecto.
