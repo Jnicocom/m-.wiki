@@ -2,7 +2,51 @@
 
 &nbsp;
 
-# Conoce lo básico antes de empezar
+> **Asegúrate de [conocer esto antes de empezar](#antes-de-empezar "Antes de empezar")**.
+
+# ¿Qué necesitas crear?
+
+- [x] [Botón](https://github.com/Jnicocom/m-/wiki/Bot%C3%B3n "Botón")
+- [x] [Carrusel](https://github.com/Jnicocom/m-/wiki/Carrusel "Carrusel")
+- [x] [Tab](https://github.com/Jnicocom/m-/wiki/Tab "Tab")
+- [x] Modal (próximamente)
+- [x] Acordión (próximamente)
+- [x] Descubre API (próximamente)
+
+## También tienes a la mano...
+
+- [x] Colores (CSS)
+
+&nbsp;
+***
+
+# Antes de empezar
+
+## Instalación para trabajo en local
+
+1. Incluye las siguientes líneas antes de la etiqueta `</head>`:
+
+>HTML
+
+```html
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css">
+<link rel="stylesheet" href="https://descubre.movistar.co/m-/1.0.0.css">
+<script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.js"></script>
+```
+
+2. Después, incluye la siguiente línea después de la etiqueta `</body>`:
+
+>HTML
+
+```html
+<script href="https://descubre.movistar.co/m-/1.0.0.js">
+```
+
+&nbsp;
+
+## Guía básica
 
 Los **objetos** y **modificadores** son clases CSS.
 
@@ -27,18 +71,3 @@ Luego, **añade uno o varios modificadores** para *modificar* sus característic
 ```
 
 Los objetos siempre inician con `m-` mientras que los modificadores con `m--`.
-
-# Ahora sí, ¿Qué necesitas crear?
-
-- [x] [Botón](https://github.com/Jnicocom/m-/wiki/Bot%C3%B3n "Botón")
-- [x] [Carrusel](https://github.com/Jnicocom/m-/wiki/Carrusel "Carrusel")
-- [x] [Tab](https://github.com/Jnicocom/m-/wiki/Tab "Tab")
-- [x] Modal (próximamente)
-- [x] Acordión (próximamente)
-- [x] Descubre API (próximamente)
-
-&nbsp;
-
-## También tienes a la mano...
-
-- [x] Colores (CSS)
