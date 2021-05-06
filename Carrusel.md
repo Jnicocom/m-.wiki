@@ -129,7 +129,7 @@ $('.--easy-carousel').slick({
 
 | Modificador | Colocación |
 | :------------ | :------------ |
-| [m--template](#m--template "m--template") | 1 |
+| [m--template](#m--template-1 "m--template") | 1 |
 
 &nbsp;
 
@@ -182,7 +182,7 @@ $('.--easy-carousel').slick({
 
 | Modificador | Colocación |
 | :------------ | :------------ |
-| [m--size](#m--size "m--size") | 1 |
+| [m--size](#m--size-1 "m--size") | 1 |
 | [m--weight](#m--weight "m--weight")| 2 |
 | [m--color](#m--color "m--color") | 3 |
 | [m--align](#m--align "m--align") | 4 |
@@ -241,7 +241,7 @@ $('.--easy-carousel').slick({
 
 | Modificador | Colocación |
 | :------------ | :------------ |
-| [m--size](#m--size "m--size") | 1 |
+| [m--size](#m--size-2 "m--size") | 1 |
 | [m--position](#m--position "m--position") | 2 |
 
 &nbsp;
