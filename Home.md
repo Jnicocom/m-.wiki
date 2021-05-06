@@ -70,4 +70,12 @@ Luego, **añade uno o varios modificadores** para *modificar* sus característic
 </div>
 ```
 
-Los objetos siempre inician con `m-` mientras que los modificadores con `m--`.
+&nbsp;
+***
+
+# Cosas que no sobra saber
+
+&nbsp;
+
+* Los objetos siempre inician con `m-` mientras que los modificadores con `m--`.
+* Los modificadores no deben ser usados sin primero definir su objeto.
