@@ -15,7 +15,7 @@
 
 ## También tienes a la mano...
 
-- [x] Colores (CSS)
+- [x] Colores
 
 &nbsp;
 ***
