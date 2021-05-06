@@ -275,9 +275,9 @@ $('.--easy-carousel').slick({
 
 ## Parámetros por defecto del slick de un carrusel
 
-```js
-//JS
+> JS
 
+```js
 slick({
     autoplay: true,
     autoplaySpeed: 7000,
