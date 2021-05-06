@@ -8,9 +8,9 @@ Usa la siguiente estructura para crear un botón:
 </a>
 ```
 
-###### Un botón se compone de los siguientes elementos:
+###### Un botón se compone de los siguientes objetos:
 
-| Elemento |
+| Objeto |
 | :------------ |
 | [m-button](#m-button "m-button") |
 
@@ -28,7 +28,7 @@ Usa la siguiente estructura para crear un botón:
 * Puedes usar `<br>` para crear un salto de línea.
 
 
-###### El elemento m-button soporta los siguientes modificadores:
+###### El objeto m-button soporta los siguientes modificadores:
 
 | Modificador | Colocación |
 | :------------ | :------------ |
