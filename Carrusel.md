@@ -29,9 +29,9 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 </div>
 ```
 
-###### Un carrusel se compone de los siguientes elementos:
+###### Un carrusel se compone de los siguientes objetos:
 
-| Elemento |
+| Objeto |
 | :------------ |
 | [m-carousel](#m-carousel "m-carousel") |
 | [m-carousel__slide](#m-carousel__slide "m-carousel__slide") |
@@ -50,7 +50,7 @@ Usa la siguiente estructura para crear un carrusel e incluir un slide:
 
 * Debe contener exclusivamente `m-carousel__slide`.
 
-###### El elemento m-carousel soporta los siguientes modificadores:
+###### El objeto m-carousel soporta los siguientes modificadores:
 
 | Modificador | Colocación |
 | :------------ | :------------ |
@@ -83,7 +83,7 @@ $('.--easy-carousel').slick({
 
 ## m--size
 
-**&rsaquo; `m--size-small`** reduce la altura del carrusel y ajusta sus elementos.
+**&rsaquo; `m--size-small`** reduce la altura del carrusel y ajusta sus objetos.
 
 &nbsp;
 
@@ -125,7 +125,7 @@ $('.--easy-carousel').slick({
 * La primera instancia debe crearse como hijo inmediado de un `m-carousel__slide`.
 * Puede contener otros `m-carousel__block`.
 
-###### El elemento m-carousel__block soporta los siguientes modificadores:
+###### El objeto m-carousel__block soporta los siguientes modificadores:
 
 | Modificador | Colocación |
 | :------------ | :------------ |
@@ -178,7 +178,7 @@ $('.--easy-carousel').slick({
 
 **&rsaquo; `m-carousel__text`** crea un texto.
 
-###### El elemento m-carousel__text soporta los siguientes modificadores:
+###### El objeto m-carousel__text soporta los siguientes modificadores:
 
 | Modificador | Colocación |
 | :------------ | :------------ |
@@ -271,7 +271,7 @@ $('.--easy-carousel').slick({
 &nbsp;
 ***
 
-# Cosas que también es útil conocer
+# Cosas que no sobra saber
 
 ## Parámetros por defecto del slick de un carrusel
 
