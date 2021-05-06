@@ -46,11 +46,17 @@
 
 &nbsp;
 
-## Guía básica
+## Instalación para trabajo en LifeRay
 
-Los **objetos** y **modificadores** son clases CSS.
+(próximamente)
 
-Primero **usa un objeto** para crear la base:
+&nbsp;
+
+## Como usar m-
+
+Para usar m- solo necesitas clases CSS que definen **objetos** y **modificadores**; algunos requieren atributos adicionales que irás conociendo en esta cómoda aventura.
+
+1. **Usa un objeto** para crear la base:
 
 > HTML
 
@@ -60,7 +66,7 @@ Primero **usa un objeto** para crear la base:
 </div>
 ```
 
-Luego, **añade uno o varios modificadores** para *modificar* sus características:
+2. Luego, **añade uno o varios modificadores** para *modificar* sus características:
 
 > HTML
 
@@ -74,8 +80,6 @@ Luego, **añade uno o varios modificadores** para *modificar* sus característic
 ***
 
 # Cosas que no sobra saber
-
-&nbsp;
 
 * Los objetos siempre inician con `m-` mientras que los modificadores con `m--`.
 * Los modificadores no deben ser usados sin primero definir su objeto.
