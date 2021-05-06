@@ -49,8 +49,11 @@ Usa la siguiente estructura para crear un tab doble:
 * Debe contener únicamente `m-button` y asignarles el atributo `data-show-tab-id` con el `id` del `m-tab` que mostrará al ser pulsado.
 
 &nbsp;
+***
 
-# Cosas que también es útil conocer
+# Cosas que no sobra saber
+
+&nbsp;
 
 ## Mostrar un tab por defecto
 
