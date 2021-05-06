@@ -19,7 +19,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 ###### Un tab se compone de los siguientes objetos:
 
-| Objecto |
+| Objeto |
 | :------------ |
 | [m-tab](#m-tab "m-tab") |
 
