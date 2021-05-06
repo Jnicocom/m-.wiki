@@ -15,7 +15,7 @@
 
 ## También tienes a la mano...
 
-- [x] Colores
+- [x] [Colores](https://github.com/Jnicocom/m-/wiki/Colores "Colores")
 
 &nbsp;
 ***
