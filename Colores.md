@@ -2,6 +2,27 @@
 
 En cambio, son variables CSS que contienen la paleta de colores usada por Movistar Colombia.
 
+> Por ejemplo, letra blanca y fondo azul oscuro en una promoción ficticia **`.promo-colombia`**:
+
+> CSS
+
+```css
+.promo-colombia {
+    font-size: 22px;
+    color: var(--m--color-white);
+    background-color: var(--m--color-blue-dark);
+}
+```
+
+###### Colores disponibles:
+
+| Color |
+| :------------ |
+| [Azul oscuro](#azul-oscuro "Azul oscuro") |
+| [Azul claro](#azul-claro "Azul claro") |
+| [Verde claro](#azul-claro "Verde claro") |
+| [Blanco](#blanco "Blanco") |
+
 &nbsp;
 ***
 
