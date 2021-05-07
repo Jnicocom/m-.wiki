@@ -36,7 +36,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.js"></script>
 ```
 
-2. Después, incluye la siguiente línea después de la etiqueta `</body>`:
+2. Después, incluye la siguiente línea justo antes de la etiqueta `</body>`:
 
 >HTML
 
