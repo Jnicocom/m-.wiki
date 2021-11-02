@@ -43,7 +43,7 @@ Usa la siguiente estructura para crear un botón:
 
 **&rsaquo; `m--template-blue-dark`** _(por defecto)_ modifica el fondo del botón a **azul oscuro con texto blanco**.
 
-**&rsaquo; `m--template-blue-dark-2`** modifica el fondo del botón a **azul claro con texto y borde blanco**.
+**&rsaquo; `m--template-blue-dark-2`** modifica el fondo del botón a **azul oscuro con texto y borde blanco**.
 
 **&rsaquo; `m--template-blue-light`** modifica el fondo del botón a **azul claro con texto blanco**.
 
