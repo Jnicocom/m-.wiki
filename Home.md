@@ -54,8 +54,7 @@
 
 ## Como usar m-
 
-Para usar m- solo necesitas clases CSS que definen **objetos** y **modificadores**; algunos requieren atributos adicionales que irás conociendo en esta cómoda aventura.
-
+Para empezar a usar m- solo necesitas clases CSS que definen **objetos** y **modificadores**.
 1. **Usa un objeto** para crear la base:
 
 > HTML
