@@ -10,11 +10,11 @@ Usa la siguiente estructura para crear un tab doble:
 
 <div class="m-tab" id="tab-1">
     Contenido del tab 1
-<div>
+</div>
 
 <div class="m-tab" id="tab-2">
     Contenido del tab 2
-<div>
+</div>
 ```
 
 ###### Un tab se compone de los siguientes objetos:
@@ -28,7 +28,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 # m-tab
 
-**&rsaquo; `m-button`** crea un tab.
+**&rsaquo; `m-tab`** crea un tab.
 
 * Debe asignarse el atributo `id` con un nombre único.
 
@@ -46,7 +46,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 * Debe eliminarse el atributo `id` de este `m-tab`.
 
-* Debe contener únicamente `m-button` y asignarles el atributo `data-show-tab-id` con el `id` del `m-tab` que mostrará al ser pulsado.
+* Debe contener únicamente `m-button` y asignarles el atributo `data-show-tab-id` con el `id` del `m-tab` que mostrará al pulsarse.
 
 &nbsp;
 ***
@@ -55,7 +55,7 @@ Usa la siguiente estructura para crear un tab doble:
 
 ## Mostrar un tab por defecto
 
-Usa el modificador `m--active` en el `m-button` al que corresponde el `m-tab` que deseas mostrar por defecto.
+Añade el modificador `m--active` al `m-button` para mostrar su `m-tab` por defecto.
 
 > Por ejemplo, mostrar el **tab 2** por defecto:
 
