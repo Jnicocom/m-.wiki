@@ -10,7 +10,7 @@
 - [x] [Carrusel](https://github.com/Jnicocom/m-/wiki/Carrusel "Carrusel")
 - [x] [Tab](https://github.com/Jnicocom/m-/wiki/Tab "Tab")
 - [x] Modal (próximamente)
-- [x] Acordión (próximamente)
+- [x] Acordeón (próximamente)
 - [x] Descubre API (próximamente)
 
 ## También tienes a la mano...
