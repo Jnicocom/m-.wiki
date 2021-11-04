@@ -215,11 +215,11 @@ $('.--easy-carousel').slick({
 
 ## m--color
 
-**&rsaquo; `m--color-blue`** modifica el color del texto a azul claro.
+**&rsaquo; `m--color-blue-light`** modifica el color del texto a azul claro.
 
-**&rsaquo; `m--color-blue-2`** modifica el color del texto a azul oscuro.
+**&rsaquo; `m--color-blue-dark`** modifica el color del texto a azul oscuro.
 
-**&rsaquo; `m--color-gray`** modifica el color del texto a gris oscuro.
+**&rsaquo; `m--color-gray-dark`** modifica el color del texto a gris oscuro.
 
 &nbsp;
 
