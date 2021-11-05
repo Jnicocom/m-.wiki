@@ -12,6 +12,7 @@
 - [x] Modal (próximamente)
 - [x] Acordeón (próximamente)
 - [x] Descubre API (próximamente)
+- [x] Escaleras (próximamente)
 
 ## También tienes a la mano...
 
